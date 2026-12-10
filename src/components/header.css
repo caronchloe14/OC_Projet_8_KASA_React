@@ -1,0 +1,28 @@
+header{
+    width: 1240px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 00px;
+}
+
+nav ul{
+    display: flex;
+}
+
+nav li{
+    list-style: none;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: 500;
+    padding: 10px 10px;
+}
+
+.header-logo{
+    height: 68px;
+}
+
+.active{
+    text-decoration: underline;
+}
