@@ -1,0 +1,31 @@
+:root {
+  --couleur-kasa: #FF6060;
+}
+
+.card {
+    border-radius: 10px;
+    height: 340px;
+    width: 340px;
+    margin: auto;
+    background-color: var(--couleur-kasa) ;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: inset 0 -80px 40px -10px rgba(0, 0, 0, 0.2); /*inset=interieur, X Y blur spread color;*/
+
+    position: relative;
+}
+
+.card h3{
+    color: white;
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+}
+
+@media (max-width: 768px) {
+    .card {
+        height: 255px;
+    }
+}

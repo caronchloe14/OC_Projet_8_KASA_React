@@ -1,0 +1,9 @@
+:root {
+  --couleur-kasa: #FF6060;
+  --grey-kasa: #F6F6F6;
+}
+
+.dropdown{
+    background-color: var(--couleur-kasa);
+    height: 40px;
+}

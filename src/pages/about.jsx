@@ -1,10 +1,21 @@
-import Banner from '../components/banner';
+import Banner from '../components/banner/banner';
 import bannerAbout from '../assets/images/banner-about.jpg';
+import Dropdown from '../components/dropdown/dropdown';
+import dropdownData from '../pages/about-data';
 
 function About() {
   return (
     <main>
       <Banner image={bannerAbout} />
+      
+      {dropdownData.map((item) => (
+      <Dropdown
+        key={item.title}
+        title={item.title}
+      >
+      {item.content}
+      </Dropdown>
+      ))}
     </main>
   );
 }

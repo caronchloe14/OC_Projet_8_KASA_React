@@ -1,9 +1,10 @@
 //Composant principal, ici que commence vraiment l'application//
 import { BrowserRouter } from 'react-router';
 import './styles/App.css'
-import Header from './components/header'
+import Header from './components/header/header'
 import Router from './router/router'
-import Footer from './components/footer'
+import Home from './pages/home'
+import Footer from './components/footer/footer'
 
 function App() {
   return (

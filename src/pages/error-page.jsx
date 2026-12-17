@@ -1,8 +1,12 @@
+import { Link } from 'react-router';
+
 function ErrorPage() {
   return (
-    <main>
+    <div className="error-content">
       <h1>404</h1>
-    </main>
+      <h2>Oups! La page que vous demandez n'existe pas.</h2>
+      <Link to='/'>Retourner sur la page d'accueil</Link>
+    </div>
   );
 }
 

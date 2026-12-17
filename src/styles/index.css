@@ -13,6 +13,13 @@ body,
   min-height: 100%;
 }
 
+header,
+main,
+.main-content{
+  max-width: 1240px;
+  margin: auto;
+}
+
 #root {
   min-height: 100vh;
   display: flex;

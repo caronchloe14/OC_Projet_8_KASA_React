@@ -1,3 +1,27 @@
+:root {
+  --couleur-kasa: #FF6060;
+}
+
 .main-content {
   flex: 1;
+}
+
+.error-content h1{
+    font-size: 30vh;
+    margin-block: 0px;
+
+}
+
+.error-content h2{
+    font-size: 4vh;
+    font-weight: 400;
+    padding: 50px 00px;
+}
+
+.error-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--couleur-kasa);
+    padding: 50px 00px;
 }

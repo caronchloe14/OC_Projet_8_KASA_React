@@ -1,5 +1,5 @@
 import './footer.css'
-import logoFooter from '../assets/images/logo-ffffff.svg';
+import logoFooter from '../../assets/images/logo-ffffff.svg';
 
 function Footer(){
   const copyright = '© 2020 Kasa. All rights reserved';

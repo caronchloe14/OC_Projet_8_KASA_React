@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router';
 import './header.css'
-import logoHeader from '../assets/images/logo-ff6060.svg'
+import logoHeader from '../../assets/images/logo-ff6060.svg'
 
 function Header(){
   return (
