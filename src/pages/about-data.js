@@ -1,4 +1,4 @@
-const dropdownData = [
+const collapseData = [
   {
     title: "Fiabilité",
     content: "Les annonces postées sur Kasa garantissent une fiabilité totale. Les photos sont conformes aux logements, et toutes les informations sont régulièrement vérifiées par nos équipes."
@@ -17,4 +17,4 @@ const dropdownData = [
   }
 ];
 
-export default dropdownData;
+export default collapseData;

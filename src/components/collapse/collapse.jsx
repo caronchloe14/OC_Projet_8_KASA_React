@@ -1,17 +1,17 @@
 import { useState } from 'react';
-import './dropdown.css'
+import './collapse.css'
 
-function Dropdown({ title, children }) {
+function Collapse({ title, children }) {
     const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="dropdown">
-        <div className="dropdown-header">
+    <div className="collapse">
+        <div className="collapse-header">
             <h2>{title}</h2>
             <i className={`fa-solid fa-chevron-up ${isOpen ? 'chevron-open' : ''}`} onClick={() => setIsOpen(!isOpen)}></i>
         </div>
 
-        <div className={`dropdown-content ${isOpen ? 'dropdown-content-open' : ''}`}>
+        <div className={`collapse-content ${isOpen ? 'collapse-content-open' : ''}`}>
             {children}
         </div>
         
@@ -19,4 +19,4 @@ function Dropdown({ title, children }) {
     );
 }
 
-export default Dropdown;
+export default Collapse;

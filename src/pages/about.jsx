@@ -1,6 +1,6 @@
 import Banner from '../components/banner/banner';
 import bannerAbout from '../assets/images/banner-about.jpg';
-import Dropdown from '../components/dropdown/dropdown';
+import Dropdown from '../components/collapse/collapse';
 import dropdownData from '../pages/about-data';
 
 function About() {

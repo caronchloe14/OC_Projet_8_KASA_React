@@ -3,7 +3,7 @@
   --grey-kasa: #F6F6F6;
 }
 
-.dropdown{
+.collapse{
     margin: 40px 00px;
     display: flex;
     flex-direction: column;
@@ -11,7 +11,7 @@
     overflow: hidden;
 }
 
-.dropdown-header{
+.collapse-header{
     background-color: var(--couleur-kasa);
     border-radius: 10px;
     display: flex;
@@ -20,10 +20,10 @@
     padding: 00px 15px;
     color: white;
     font-size: 16px;
-    min-height: 5Opx;
+    min-height: 50px;
 }
 
-.dropdown-content {
+.collapse-content {
     background-color: var(--grey-kasa);
     border-radius: 00px 00px 10px 10px;
     font-size: 20px;
@@ -32,7 +32,7 @@
     transition: max-height 0.4s ease, padding 0.6s ease;
 }
 
-.dropdown-content-open {
+.collapse-content-open {
     max-height: 500px;
     padding: 20px;
 }

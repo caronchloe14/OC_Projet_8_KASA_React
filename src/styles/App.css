@@ -6,6 +6,15 @@
   flex: 1;
 }
 
+/*LOGEMENT*/
+.descriptive-content{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 20px;
+}
+
+/*ERROR-PAGE*/
 .error-content h1{
     font-size: 30vh;
     margin-block: 0px;

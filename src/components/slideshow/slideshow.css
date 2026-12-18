@@ -1,0 +1,41 @@
+:root {
+  --couleur-kasa: #FF6060;
+}
+
+.slideshow{
+    max-width: 1240px;
+    height: 415px;
+    background-color: var(--couleur-kasa);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border-radius: 20px;
+}
+
+.slideshow-nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin-bottom: 80px;
+
+}
+
+.slideshow-nav button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+.fa-chevron-left,
+.fa-chevron-right{
+    font-size: 54px;
+    color: white;
+    padding: 30px;
+}
+
+.slideshow-page{
+    font-size: 22px;
+    color: white;
+    text-align: center;
+}
