@@ -9,6 +9,7 @@ function Router(){
         <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
+            <Route path="/logement/" element={<Logement />} /> {/*Supprimer une fois les logements injectés*/}
             <Route path="/logement/:id" element={<Logement />} /> {/*On prend en compte l'id du logement dans l'URL*/}
             <Route path="*" element={<ErrorPage />} /> {/* Intercepter toute autre URL que celles connues et afficher la page d'erreur */}
         </Routes>

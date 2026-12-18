@@ -24,6 +24,16 @@
     left: 15px;
 }
 
+.cards-container{
+    margin: 35px 00px;
+    background-color: #F6F6F6;
+    border-radius: 20px;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
 @media (max-width: 768px) {
     .card {
         height: 255px;

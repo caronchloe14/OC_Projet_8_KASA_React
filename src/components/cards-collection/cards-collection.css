@@ -1,9 +1,0 @@
-.cards-container{
-    margin: 35px 00px;
-    background-color: #F6F6F6;
-    border-radius: 20px;
-    padding: 40px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 40px;
-}

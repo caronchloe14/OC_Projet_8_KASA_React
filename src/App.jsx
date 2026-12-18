@@ -3,7 +3,6 @@ import { BrowserRouter } from 'react-router';
 import './styles/App.css'
 import Header from './components/header/header'
 import Router from './router/router'
-import Home from './pages/home'
 import Footer from './components/footer/footer'
 
 function App() {
