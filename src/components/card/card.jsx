@@ -8,7 +8,7 @@ import './card.css';
 
 function Card({ logement }){
   return (
-    <Link to={`/logement/${logement.id}`}> 
+    <Link to={`/logement/:${logement.id}`}> 
         <div className="card" style={{ '--card-cover': `url(${logement.cover})` }}>
             <h3>{logement.title}</h3>
         </div>
