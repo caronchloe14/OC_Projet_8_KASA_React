@@ -1,6 +1,7 @@
 import Banner from '../components/banner/banner';
 import bannerHome from '../assets/images/banner-home.jpg';
 import Card from '../components/card/card';
+import { recupererLogements } from '../services/api.js';
 
 function Home() {
   return (
@@ -8,18 +9,11 @@ function Home() {
       <Banner image={bannerHome} />
         <section className="cards-container">
             <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
         </section>
     </main>
   );
 }
 
 export default Home;
+
+recupererLogements();
